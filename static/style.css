@@ -1,0 +1,8 @@
+.card-img-top {
+    height: 400px;
+    object-fit: cover;
+}
+.star {
+    width: 20px;
+    height: auto;
+}
